@@ -45,6 +45,10 @@ In pairs with its twin — but answers are heavier than questions, so this libra
 - **500 answers stand on the shelves today**, matched pair-for-pair with the first 500 questions. The questions library stands at 4,984 — the answers are coming behind them, wave by wave, and this page will always state the true matched count.
 - **Living libraries** — answers get revised when the evidence moves; a library that can't be corrected is a museum
 
+## Community questions
+
+When a question submitted by a reader is accepted into the Questions library, its answer joins a future answers wave here, under the matching A-ID — same number, same shelf. Community questions don't jump the queue; they take their place in the waves like every other question.
+
 ## The Goal
 
 Shane set the goal in plain words: **"The goal's a million. Then after that a billion. And a trillion."**
