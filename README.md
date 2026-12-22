@@ -1,5 +1,7 @@
 # Answers of the Universe
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25544506.svg)](https://doi.org/10.5281/zenodo.25544506)
+
 ## What this is
 
 The companion library to **Questions of the Universe** — shelved separately, on purpose.
